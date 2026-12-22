@@ -60,15 +60,19 @@ ol a {
     color: #4da3ff;
     font-weight: bold;
 }
-
+.home-bar {
+    height: 30px;
+    margin: 0 0 16px 0;
+    display: flex;
+    align-items: center;
+}
 .home-link {
     font-weight: bold;
     text-decoration: none;
-    font-size: 1.3em;
+    font-size: 2.3em;
+    line-height: 1;
     color: #4da3ff;
 }
-
-/* LYRICS BOX */
 .lyrics {
     min-height: 120px;
     border: 1px solid #444;
@@ -77,8 +81,6 @@ ol a {
     background: #111;
     color: #fff;
 }
-
-/* images inside lyrics float right and match album size */
 .lyrics img {
     float: right;
     width: 430px;
@@ -92,7 +94,7 @@ ol a {
 
 <body>
 
-<p><a href="albums.html" class="home-link">Home</a></p>
+<p class="home-bar"><a href="albums.html" class="home-link">Home</a></p>
 
 <div class="cover-wrapper">
     <img src="images/DONT LOOK BUY COVER.jpg" alt="DON'T LOOK - BUY!! Cover">
@@ -155,14 +157,14 @@ And get a little 'Vas' around the rim!'<br>
 <br>
 But my thoughts were getting dirty<br>
 So I dissed them straight away<br>
-And start a play on a new angle<br>
+And start a play on a new angle.<br>
 So I said, "Oh, I like your bangle<br>
 How much did it cost?"<br>
 She said,<br>
 "Oh, it's a present from my ex"<br>
 Now I'm looking at my best<br>
 Now I'm dressed to impress<br>
-I guess he failed the final test?!"<br>        
+I guess he failed the final test?!"<br>
 Hope you don't think I'm gonna be next<br>
 'Cause I get vexed if you're playing them kind of tricks<br>
 'Cause I boot you out of my life<br>
@@ -174,7 +176,7 @@ And not only seeing me for my money<br>
 'Cause, honey, I don't play that and all that crap.<br>
 "And that's a fact." as ol' J.R. would say O.K!<br>
 <br>
-"All right, Rizz, don't be tripping.<br>
+"All right, Rizz, don't be tripping<br>
 I know you've been sipping a little wine<br>
 And I'm sure you'll find<br>
 That I'm not that sort of girl who travels the world"<br>
@@ -683,7 +685,7 @@ You scared the love right out of me<br>
     <source src="audio/In_A_Funny_Way_I_Dont_Feel_Sorry.mp3" type="audio/mpeg">
 </audio>
     <div class="lyrics">
-        <img src="images/in-a-funny-way-i-dont-feel-sorry-youre-getting-what-you-served.jpg" alt="Lyric Image">
+        <img src="images/in-a-funny-way-i-dont-feel-sorry-youre-getting-what-you-served.png" alt="Lyric Image">
 The name of the game that we're all playing<br>
 Trying to get proposition with a little discretion<br>
 Without upsetting the person you let into your lifestyle<br>
@@ -1018,6 +1020,7 @@ A foundational text that prioritises identity, doctrine and voice over polish
 <div class="nav">
     <a href="Album1.html">&larr; Previous Album</a>
     <a href="Album3.html">Next Album &rarr;</a>
+<p><a href="albums.html" class="home-link">Home</a></p>
 </div>
 
 <!-- DYNAMIC ALBUM FAVICON INJECTION SCRIPT -->
