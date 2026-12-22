@@ -60,15 +60,19 @@ ol a {
     color: #4da3ff;
     font-weight: bold;
 }
-
+.home-bar {
+    height: 30px;
+    margin: 0 0 16px 0;
+    display: flex;
+    align-items: center;
+}
 .home-link {
     font-weight: bold;
     text-decoration: none;
-    font-size: 1.3em;
+    font-size: 2.3em;
+    line-height: 1;
     color: #4da3ff;
 }
-
-/* LYRICS BOX */
 .lyrics {
     min-height: 120px;
     border: 1px solid #444;
@@ -77,8 +81,6 @@ ol a {
     background: #111;
     color: #fff;
 }
-
-/* images inside lyrics float right and match album size */
 .lyrics img {
     float: right;
     width: 430px;
@@ -92,7 +94,7 @@ ol a {
 
 <body>
 
-<p><a href="albums.html" class="home-link">Home</a></p>
+<p class="home-bar"><a href="albums.html" class="home-link">Home</a></p>
 
 <div class="cover-wrapper">
     <img src="images/LYRICAL CONTENT COVER.jpg" alt="LYRICAL CONTENT Cover">
@@ -472,7 +474,7 @@ Well, watch you smile, don't get carried away<br>
 Though the way that dress behaves, it's got plenty to say<br>
 So don't try being somebody you think I might choose<br>
 I came back from the dead and I came inside you<br>
-My Interlude<br>       
+My Interlude<br>
     </div>
 </section>
 
@@ -1188,6 +1190,7 @@ Yeah you know that<br>    </div>
 <div class="nav">
     <a href="Album2.html">&larr; Previous Album</a>
     <a href="Album4.html">Next Album &rarr;</a>
+<p><a href="albums.html" class="home-link">Home</a></p>
 </div>
 
 <!-- DYNAMIC ALBUM FAVICON INJECTION SCRIPT -->
